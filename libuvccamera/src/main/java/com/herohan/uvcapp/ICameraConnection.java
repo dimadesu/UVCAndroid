@@ -79,5 +79,7 @@ interface ICameraConnection {
 
     void setVideoCaptureConfig(UsbDevice device, VideoCaptureConfig config);
 
+    com.serenegiant.usb.USBMonitor getUSBMonitor();
+
     void release();
 }

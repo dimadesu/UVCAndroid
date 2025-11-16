@@ -505,6 +505,11 @@ class CameraConnectionService {
             }
         }
 
+        @Override
+        public USBMonitor getUSBMonitor() {
+            return mUSBMonitor;
+        }
+
         private class MyOnDeviceConnectListener implements OnDeviceConnectListener {
             @Override
             public void onAttach(final UsbDevice device) {

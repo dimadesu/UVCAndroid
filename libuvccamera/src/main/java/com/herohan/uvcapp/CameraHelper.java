@@ -437,6 +437,19 @@ public class CameraHelper implements ICameraHelper {
         });
     }
 
+    /**
+     * Get the USBMonitor instance for USB device operations.
+     * This is required for USB audio capture with AudioStrategyUAC.
+     * 
+     * @return the USBMonitor instance, or null if not initialized
+     */
+    public com.serenegiant.usb.USBMonitor getUsbMonitor() {
+        if (mService != null) {
+            return mService.getUSBMonitor();
+        }
+        return null;
+    }
+
     @Override
     public void releaseAll() {
         if (DEBUG) Log.d(TAG, "releaseAll: " + this);
